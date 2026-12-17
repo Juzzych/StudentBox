@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отчёт по проекту StudentBox — ЛР № 8</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 920px;
+      margin: 32px auto;
+      padding: 0 16px;
+      color: #1f2937;
+      line-height: 1.55;
+      background: #f8fafc;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #dbe4ee;
+      border-radius: 10px;
+      padding: 28px 32px;
+    }
+    h1, h2 {
+      color: #1b3a57;
+      margin-top: 0;
+    }
+    h2 {
+      margin-top: 26px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    .meta {
+      background: #f1f5f9;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 9px 12px;
+      text-align: left;
+    }
+    th {
+      background: #eaf1f8;
+      color: #1b3a57;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    a {
+      color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Проект «StudentBox» (Release1)</h1>
+    <p><strong>Цель проекта:</strong> разработать единое консольное приложение на C++ с пятью учебными модулями и отработать командную разработку ПО по гибкой методологии Agile/Scrum и Kanban с контролем версий в GitHub.</p>
+
+    <div class="meta">
+      <p style="margin: 0 0 6px;"><strong>Учебное заведение:</strong> УО «БГТУ», ФИТ, 1 курс, 3 группа (дисциплина «Введение в разработку ПО», преподаватель Лыкова Ю.Д.)</p>
+      <p style="margin: 0 0 6px;"><strong>Лидер команды (Скрам-мастер):</strong> Ошмяна М.В.</p>
+      <p style="margin: 0 0 6px;"><strong>Дата начала работ:</strong> 2026-12-10</p>
+      <p style="margin: 0;"><strong>Дата завершения работ:</strong> 2026-12-17</p>
+    </div>
+
+    <h2>Команда и разработанные модули</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Участник</th>
+          <th>Роль в команде</th>
+          <th>Разработанный модуль</th>
+          <th>Ветка Git</th>
+          <th>Вклад (из 10)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ошмяна М.В.</td>
+          <td>Скрам-мастер, тимлид</td>
+          <td>Модуль 1: Калькулятор целых чисел (вар. 4), главное меню, отчёт</td>
+          <td><code>feature/int-calc</code></td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>Ященя О.А.</td>
+          <td>Разработчик, тест-аналитик</td>
+          <td>Модуль 2: Калькулятор для работы со строками (вар. 6)</td>
+          <td><code>feature/str-calc</code></td>
+          <td>9</td>
+        </tr>
+        <tr>
+          <td>Литорович В.П.</td>
+          <td>Разработчик, тест-дизайнер</td>
+          <td>Модуль 3: Перевод числа 2 &harr; 10 (вар. 10)</td>
+          <td><code>feature/bin-dec</code></td>
+          <td>9</td>
+        </tr>
+        <tr>
+          <td>Телешков И.П.</td>
+          <td>Разработчик, документатор</td>
+          <td>Модуль 4: Представление числа в 2, 8, 10 и 16 системах (вар. 11)</td>
+          <td><code>feature/num-systems</code></td>
+          <td>9</td>
+        </tr>
+        <tr>
+          <td>Глазков Я.Д.</td>
+          <td>Разработчик, QA-инженер</td>
+          <td>Модуль 5: Шифр Цезаря, ключ 1&ndash;25 (доп. вар. 2)</td>
+          <td><code>feature/caesar</code></td>
+          <td>9</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Документация и репозиторий</h2>
+    <ul>
+      <li>Репозиторий проекта: <a href="https://github.com/Juzzych/StudentBox">https://github.com/Juzzych/StudentBox</a></li>
+      <li>Документация проекта (GitHub Wiki): <a href="https://github.com/Juzzych/StudentBox/wiki">https://github.com/Juzzych/StudentBox/wiki</a></li>
+      <li>Задачи спринта <code>Release1</code> (Issues): <a href="https://github.com/Juzzych/StudentBox/issues">https://github.com/Juzzych/StudentBox/issues</a></li>
+      <li>Состав документации: техническое задание, Product Backlog, User Stories, диаграммы вариантов использования, блок-схемы модулей и таблица тест-кейсов (TC-01 — TC-10).</li>
+    </ul>
+  </main>
+</body>
+</html>
